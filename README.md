@@ -2,9 +2,7 @@
 
 פרויקט אישי לקורס יישומי בינה מלאכותית בעולם העסקי.
 
-האתר הוא אמצעי המחשה פדגוגי ואינטראקטיבי למושג Large Language Models.
-הוא מדגים את התהליך:
-Sentence → Tokens → Embeddings → Attention → Next Token Prediction → Response
+אתר אינטראקטיבי שממחיש את המושג Large Language Models דרך מסע פדגוגי: Tokenization, Embeddings, Transformer Attention, Next Token Prediction וחידון מסכם.
 
 ## קבצים
 - index.html
