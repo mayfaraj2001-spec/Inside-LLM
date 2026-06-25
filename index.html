@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside the Mind of an LLM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <div class="progress"><span id="progressBar"></span></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="logo">AI</span><span>Inside LLM</span></div>
+    <nav>
+      <a href="#journey">מסע</a>
+      <a href="#playground">סימולטור</a>
+      <a href="#quiz">חידון</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">פרויקט אישי · יישומי בינה מלאכותית בעולם העסקי</p>
+        <h1>Inside the Mind of an <span>LLM</span></h1>
+        <p class="subtitle">מסע אינטראקטיבי שממחיש איך מודלי שפה גדולים מפרקים טקסט, מייצגים משמעות, משתמשים ב־Transformer ומנבאים את הטוקן הבא.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#journey">Start the Journey</a>
+          <a class="btn ghost" href="#playground">Try Playground</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <div class="chat-window">
+          <div class="chat-line user">Artificial intelligence is</div>
+          <div class="typing"><span></span><span></span><span></span></div>
+          <div class="chat-line bot">powerful because it predicts language step by step.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro reveal" id="journey">
+      <p class="eyebrow">Stop 01</p>
+      <h2>מהו Large Language Model?</h2>
+      <p>מודל שפה גדול הוא מערכת AI שאומנה על כמויות עצומות של טקסט. המודל לא “חושב” כמו אדם, אלא לומד דפוסים סטטיסטיים בשפה כדי לנבא איזה טוקן צפוי להגיע בהמשך.</p>
+      <div class="cards">
+        <article><h3>Language</h3><p>המודל עובד עם טקסט ושפה טבעית.</p></article>
+        <article><h3>Large</h3><p>הוא מאומן על דאטה גדול ומכיל פרמטרים רבים.</p></article>
+        <article><h3>Model</h3><p>הוא קירוב מתמטי שמנסה לחזות את ההמשך הסביר ביותר.</p></article>
+      </div>
+    </section>
+
+    <section class="section timeline reveal">
+      <p class="eyebrow">The Core Process</p>
+      <h2>המסלול שהטקסט עובר</h2>
+      <div class="steps-grid">
+        <div class="step"><span>1</span><h3>Input</h3><p>המשתמש מזין משפט.</p></div>
+        <div class="step"><span>2</span><h3>Tokens</h3><p>המשפט מתפרק ליחידות קטנות.</p></div>
+        <div class="step"><span>3</span><h3>Embeddings</h3><p>כל טוקן הופך לווקטור מספרי.</p></div>
+        <div class="step"><span>4</span><h3>Transformer</h3><p>המילים “מסתכלות” אחת על השנייה באמצעות Attention.</p></div>
+        <div class="step"><span>5</span><h3>Prediction</h3><p>המודל מנבא את הטוקן הבא.</p></div>
+      </div>
+    </section>
+
+    <section class="section playground reveal" id="playground">
+      <div class="section-head">
+        <div><p class="eyebrow">Interactive Playground</p><h2>נסי משפט משלך</h2></div>
+        <p>זהו סימולטור לימודי בלבד — לא מודל שפה אמיתי.</p>
+      </div>
+      <div class="play-box">
+        <div class="input-row">
+          <input id="sentenceInput" type="text" value="Artificial intelligence is" placeholder="כתבי משפט קצר באנגלית או בעברית" />
+          <button id="runBtn" class="btn primary">Generate</button>
+        </div>
+        <div class="demo-stage">
+          <h3>1. Tokenization</h3>
+          <div id="tokens" class="tokens"></div>
+        </div>
+        <div class="demo-stage">
+          <h3>2. Embeddings</h3>
+          <div id="vectors" class="vectors"></div>
+        </div>
+        <div class="demo-stage attention-stage">
+          <h3>3. Transformer Attention</h3>
+          <div id="attention" class="attention"></div>
+        </div>
+        <div class="demo-stage prediction">
+          <h3>4. Next Token Prediction</h3>
+          <div id="predictionWords" class="prediction-words"></div>
+          <p id="finalSentence" class="final-sentence"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <p class="eyebrow">Key Idea</p>
+      <h2>הדבר הכי חשוב לזכור</h2>
+      <div class="big-insight">
+        <p>LLM לא “יודע” תשובות כמו אדם. הוא מחשב הסתברויות, מזהה קשרים בין טוקנים, ובוחר את ההמשך הסביר ביותר לפי ההקשר.</p>
+      </div>
+    </section>
+
+    <section class="section facts reveal">
+      <p class="eyebrow">Fun Facts</p>
+      <h2>שלוש עובדות קצרות</h2>
+      <div class="flip-grid">
+        <div class="flip"><div><h3>Tokens</h3><p>מודלים עובדים עם טוקנים, לא בהכרח עם מילים שלמות.</p></div></div>
+        <div class="flip"><div><h3>Context</h3><p>ההקשר משפיע על המילה הבאה שהמודל ינבא.</p></div></div>
+        <div class="flip"><div><h3>Parameters</h3><p>פרמטרים הם הערכים שהמודל למד במהלך האימון.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section quiz reveal" id="quiz">
+      <p class="eyebrow">Final Challenge</p>
+      <h2>חידון קצר</h2>
+      <div id="quizBox" class="quiz-box"></div>
+      <button id="submitQuiz" class="btn primary">בדיקת תשובות</button>
+      <div id="scoreBox" class="score-box"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Inside the Mind of an LLM · Educational AI Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
